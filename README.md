@@ -7,10 +7,10 @@ Technical Program Manager at Google with a background in systems engineering, al
 
 ## What I'm Into
 
-**Enterprise AI Architecture**: Currently researching governed vs. ungoverned AI implementations and writing about platform design patterns. I think a lot about how organizations can build AI systems that are secure, observable, and actually maintainable.
-**Full-Stack Development**: build tools that solve real problems, mostly for myself. Flutter for mobile, FastAPI for backends, Next.js when I need something web-forward. Supabase is my go-to for getting things off the ground fast.
-**Self-Hosted Everything**: I run my own infrastructure because I enjoy it (and the occasional 2am debugging session when something breaks). Coolify, Cloudflare Tunnels, and a repurposed MacBook Pro that refuses to quit.
-**Systems Thinking** — My engineering background means I tend to see everything as interconnected systems waiting to be optimized. Sometimes that's useful. Sometimes it's just how my brain works.
+- **Enterprise AI Architecture**: Currently researching governed vs. ungoverned AI implementations and writing about platform design patterns. I think a lot about how organizations can build AI systems that are secure, observable, and actually maintainable.
+- **Full-Stack Development**: build tools that solve real problems, mostly for myself. Flutter for mobile, FastAPI for backends, Next.js when I need something web-forward. Supabase is my go-to for getting things off the ground fast.
+- **Self-Hosted Everything**: I run my own infrastructure because I enjoy it (and the occasional 2am debugging session when something breaks). Coolify, Cloudflare Tunnels, and a repurposed MacBook Pro that refuses to quit.
+- **Systems Thinking**: My engineering background means I tend to see everything as interconnected systems waiting to be optimized. Sometimes that's useful. Sometimes it's just how my brain works.
 
 ## Tech I’m comfortable shipping with
 
